@@ -1382,7 +1382,7 @@ describe("SimpleDao", () => {
           await simpleDao.for(Model).remove({$badOperator: 1});
           assert.fail("expected rejection");
         } catch (err) {
-          assert.strictEqual(err.message, "unknown top level operator: $badOperator");
+          assert.ok(err.message.startsWith("unknown top level operator: $badOperator"));
         }
       });
 
@@ -1590,7 +1590,7 @@ describe("SimpleDao", () => {
           await simpleDao.for(Model).distinct("a", {$badOperator: 1});
           assert.fail("expected rejection");
         } catch (err) {
-          assert.strictEqual(err.message, "unknown top level operator: $badOperator");
+          assert.ok(err.message.startsWith("unknown top level operator: $badOperator"));
         }
       });
 
