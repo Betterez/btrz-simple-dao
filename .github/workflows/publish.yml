@@ -1,0 +1,21 @@
+name: Publish Package
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "24.23.0"
+          registry-url: "https://registry.npmjs.org"
+
+      - run: npm publish

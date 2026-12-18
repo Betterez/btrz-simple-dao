@@ -1,0 +1,15 @@
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+releaseNotes.txt
+/test-results
+.idea
+node_modules
+package-lock.json
+.github/
