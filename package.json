@@ -33,7 +33,7 @@
   },
   "homepage": "https://github.com/Betterez/btrz-simple-dao",
   "dependencies": {
-    "mongodb": "3.6.12"
+    "mongodb": "7.9.0"
   },
   "devDependencies": {
     "chance": "1.1.13"
